@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Películas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>BLOG de Películas super cool</h1>
+
+    <h2>
+        Bienvenido al blog de películas, donde podes explorar, agregar y guardar tus películas favoritas.
+    </h2>
+
+  
+    <button class="carritomexa" type="button">favoritos</button>
+
+    <dialog class="ventanacarrito">
+        <h2>Tus películas favoritas</h2>
+        <ul class="carrito"></ul>
+        <button class="cerrarcarrito" type="button">Cerrar</button>
+    </dialog>
+
+
+    <!-- AGREGAR PELICULA -->
+
+    <section>
+
+        <div class="form">
+
+            <form class="form">
+
+                <h3>Agregar película</h3>
+
+                <p>Completá los campos para añadir una película al catálogo.</p>
+
+                <input type="text" class="nombre" placeholder="Nombre" required>
+
+                <input type="number" class="añoEstreno" placeholder="Año de estreno" required>
+
+                <input type="text" class="portada" placeholder="Portada por URL" required>
+
+                <input type="text" class="director" placeholder="Director" required>
+
+                <textarea class="descripcion" placeholder="Descripción" required></textarea>
+
+                <label>Géneros:</label>
+
+                <select class="generos" multiple></select>
+
+                <button class="enviar" type="submit">Enviar</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- LISTA DE PELICULAS -->
+
+    <section>
+
+        <h2>Lista de películas</h2>
+
+        <ul class="lista"></ul>
+
+    </section>
+
+    <script src="scripts.js"></script>
+
+</body>
+</html>

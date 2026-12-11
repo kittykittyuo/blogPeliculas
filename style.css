@@ -1,0 +1,274 @@
+
+/* =================================
+   PINK MOVIE BLOG - 2000s
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background-color: #ffe6f1;
+    background-image: radial-gradient(#f7b4d0 1px, transparent 1px);
+    background-size: 18px 18px;
+    color: #843b61;
+    padding: 30px;
+}
+
+/* TITULO PRINCIPAL */
+
+h1 {
+    background: linear-gradient(135deg, #ffacd0, #f77eaf);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    border: 4px double white;
+    outline: 2px solid #e878a8;
+    border-radius: 15px;
+    font-size: 35px;
+    text-shadow: 2px 2px #c34d85;
+    box-shadow: 5px 5px #e9a0bf;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* DESCRIPCION */
+
+h1 + h2 {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 20px;
+    background: #fff7fb;
+    border: 2px dashed #ed91b9;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.7;
+    font-weight: normal;
+}
+
+/* BOTON FAVORITOS */
+
+.carritomexa {
+    display: block;
+    margin: 20px auto;
+    font-size: 23px;
+    padding: 12px 25px;
+}
+
+/* SECCIONES */
+
+section {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #fff8fc;
+    border: 3px solid #f4a2c5;
+    border-radius: 15px;
+    box-shadow: 5px 5px #edbdd2;
+}
+
+/* TITULOS DE SECCION */
+
+h2 {
+    color: #d64c91;
+    margin-bottom: 18px;
+    border-bottom: 2px dotted #f19ac0;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #d34c91;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+/* FORMULARIO */
+
+.form {
+    width: 100%;
+}
+
+form p {
+    margin-bottom: 18px;
+    color: #a35b7d;
+}
+
+input,
+textarea,
+select {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    padding: 13px;
+    border: 2px solid #f1a0c3;
+    border-radius: 9px;
+    background: #fff0f7;
+    color: #843b61;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #d94e91;
+    background: white;
+    box-shadow: 0 0 7px #f4a5c9;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+label {
+    display: block;
+    color: #c54a86;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+select[multiple] {
+    min-height: 100px;
+}
+
+/* BOTONES */
+
+button {
+    background: linear-gradient(#ffb9d7, #ef75a9);
+    color: white;
+    border: 2px solid #dc5b96;
+    border-radius: 9px;
+    padding: 11px 20px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 3px 3px #d88aad;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #dc5796;
+    transform: translateY(-2px);
+}
+
+/* LISTA DE PELICULAS */
+
+.lista {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+/* TARJETAS DE PELICULAS */
+
+.lista li {
+    background: #fff0f7;
+    border: 2px dashed #ed91b9;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 4px 4px #f1c1d7;
+    text-align: center;
+}
+
+.lista img {
+    width: 100%;
+    max-width: 190px;
+    height: 260px;
+    object-fit: cover;
+    border: 4px solid white;
+    outline: 2px solid #e989b4;
+    border-radius: 6px;
+    margin: 12px auto;
+}
+
+.lista h3 {
+    font-size: 19px;
+}
+
+.lista p {
+    margin: 9px 0;
+    line-height: 1.5;
+}
+
+/* DIALOG DE FAVORITOS */
+
+dialog {
+    width: 90%;
+    max-width: 450px;
+    margin: auto;
+    padding: 25px;
+    background: #fff3f9;
+    border: 3px double #e879aa;
+    border-radius: 15px;
+    color: #843b61;
+    box-shadow: 0 0 20px #c46b94;
+}
+
+dialog::backdrop {
+    background: rgba(111, 42, 78, 0.55);
+}
+
+.carrito {
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.carrito li {
+    padding: 10px;
+    border-bottom: 1px dashed #e99abd;
+}
+
+/* ENLACES */
+
+a {
+    color: #d64c91;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* SCROLL */
+
+::-webkit-scrollbar {
+    width: 11px;
+}
+
+::-webkit-scrollbar-track {
+    background: #ffe6f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ed91b9;
+    border-radius: 10px;
+    border: 2px solid #ffe6f1;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    .lista {
+        grid-template-columns: 1fr;
+    }
+}
